@@ -1,4 +1,0 @@
-
-K          → hover docs
-gd         → go to definition
-gr         → references

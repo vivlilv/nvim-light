@@ -1,20 +1,21 @@
 return {
-  "stevearc/conform.nvim",
+	"stevearc/conform.nvim",
 
-  config = function()
-    require("conform").setup({
-      formatters_by_ft = {
-        javascript = { "prettier" },
-        typescript = { "prettier" },
-        json = { "prettier" },
-        python = { "black" },
-        lua = { "stylua" },
-      },
+	config = function()
+		require("conform").setup({
+			formatters_by_ft = {
+				javascript = { "prettier" },
+				typescript = { "prettier" },
+				json = { "jq" },
+				python = { "black" },
+				lua = { "stylua" },
+				go = { "goimports", "gofmt" },
+			},
 
-      format_on_save = {
-        timeout_ms = 500,
-        lsp_fallback = true,
-      },
-    })
-  end,
+			format_on_save = {
+				timeout_ms = 500,
+				lsp_fallback = false,
+			},
+		})
+	end,
 }
